@@ -3,7 +3,7 @@
 Sistema de Gestão, Documentação de trabalho passados e presente, controle de tarefas e transferência/desligamento de cargo
 
 "**Integrantes do Grupo**"
-* Integrante: Giovanni Gasparetto Ra:
+* Integrante: Giovanni Gasparetto Ra:800136
 * Integrante: Kauã Ferreira Pires Ra:823507
 * Integrante: Kenji Asaeda Ra: 801092
 ____________________________________________
