@@ -4,7 +4,7 @@ import pandas as pd
 import os
 
 # Configuração da Página
-st.set_page_config(page_title="Baja Knowledge Hub", page_icon="🏎️", layout="wide")
+st.set_page_config(page_title="Projeto Baja", page_icon="🏎️", layout="wide")
 
 # Função de Conexão com o PostgreSQL
 def get_connection():
