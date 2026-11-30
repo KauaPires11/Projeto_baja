@@ -10,9 +10,9 @@ INSERT INTO SUBSISTEMAS (nome_pasta, descricao) VALUES
 -- 2. Inserir Membros de Teste (Vinculados aos Subsistemas)
 -- Nota: Um líder e membros comuns para testar as regras de permissão e handover
 INSERT INTO MEMBRO (nome, ra, email, cargo, status_ativo, certificado_liberado, data_entrada, id_subsistemas) VALUES 
-('Giovanni Gasparetto', '800136', 'giovanni@baja.ufscar.br', 'Lider', TRUE, FALSE, '2024-03-01', 1),
-('Kauã Ferreira Pires', '823507', 'kaua@baja.ufscar.br', 'Membro', TRUE, FALSE, '2024-03-01', 2),
-('Kenji Asaeda', '801092', 'kenji@baja.ufscar.br', 'Membro', TRUE, FALSE, '2024-08-15', 3),
+('Giovanni Gasparetto', '800136', 'gmgasparetto@estudante.ufscar.br', 'Lider', TRUE, FALSE, '2024-03-01', 1),
+('Kauã Ferreira Pires', '823507', 'kfpires@estudante.ufscar.br', 'Membro', TRUE, FALSE, '2024-03-01', 2),
+('Kenji Asaeda', '801092', 'kenjiasaeda123@gmail.com', 'Membro', TRUE, FALSE, '2024-08-15', 3),
 
 -- 3. Inserir Tarefas Iniciais no Cronograma (Gantt)
 INSERT INTO TAREFA_GANTT (titulo, descricao, data_inicio_prevista, data_fim_prevista, status, id_subsistemas, id_responsavel) VALUES 
