@@ -5,7 +5,7 @@ Sistema de Gestão, Documentação de trabalho passados e presente, controle de 
 "**Integrantes do Grupo**"
 * Integrante: Giovanni Gasparetto Ra:
 * Integrante: Kauã Ferreira Pires Ra:823507
-* Integrante: Kenji Asaeda Ra:
+* Integrante: Kenji Asaeda Ra: 801092
 ____________________________________________
 ## Ambiente de Desenvolvimento
 * **Sistema Operacional:** Windows 11
