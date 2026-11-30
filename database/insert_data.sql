@@ -10,7 +10,7 @@ INSERT INTO SUBSISTEMAS (nome_pasta, descricao) VALUES
 -- 2. Inserir Membros de Teste (Vinculados aos Subsistemas)
 -- Nota: Um líder e membros comuns para testar as regras de permissão e handover
 INSERT INTO MEMBRO (nome, ra, email, cargo, status_ativo, certificado_liberado, data_entrada, id_subsistemas) VALUES 
-('Giovanni Gasparetto', '100001', 'giovanni@baja.ufscar.br', 'Lider', TRUE, FALSE, '2024-03-01', 1),
+('Giovanni Gasparetto', '800136', 'giovanni@baja.ufscar.br', 'Lider', TRUE, FALSE, '2024-03-01', 1),
 ('Kauã Ferreira Pires', '823507', 'kaua@baja.ufscar.br', 'Membro', TRUE, FALSE, '2024-03-01', 2),
 ('Kenji Asaeda', '801092', 'kenji@baja.ufscar.br', 'Membro', TRUE, FALSE, '2024-08-15', 3),
 
