@@ -1,25 +1,39 @@
-# 🎈 Blank app template
+# projeto_baja 
 
-A simple Streamlit app template for you to modify!
+Sistema de Gestão, Documentação de trabalho passados e presente, controle de tarefas e transferência/desligamento de cargo
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+"**Integrantes do Grupo**"
+* Integrante: Giovanni Gasparetto Ra:
+* Integrante: Kauã Ferreira Pires Ra:823507
+* Integrante: Kenji Asaeda Ra:
+____________________________________________
+## Ambiente de Desenvolvimento
+* **Sistema Operacional:** Windows 11
+* **Base de Dados:** PostgreSQL (Versão 15.x)
+* **Linguagem / Framework:** Python 3.10 / Streamlit
+____________________________________________
+## Passo a Passo do zero de como executar o programa
 
-### How to run it on your own machine
 
-Prerequisite: install `uv` if you don't already have it.
+____________________________________________
+### 1. Clonar o Repositório
+Abra o terminal e execute os comandos abaixo para clonar o repositório e entrar na pasta do projeto:
 
+``` bash
+ git clone [https://github.com/KauaPires11/projeto_baja.git](https://github.com/KauaPires11/projeto_baja.git)
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
 
-1. Sync the dependencies
+### 2. Configurar Base de Dados
+* Certifique-se de que o PostgreSQL está instalado e em execução no seu computador.
+* Crie uma base de dados vazia para o projeto:
+CREATE DATABASE projeto_baja_db;
 
-   ```
-   $ uv sync
-   ```
+### 3. Instalar Dependência
+instalar bibliotecas necessárias para o uso 
 
-2. Run the app
+pip install -r requirements.txt
 
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+### 4. Iniciar Aplicação
+inicie a interface gráfica
+
+streamlit run app.py
